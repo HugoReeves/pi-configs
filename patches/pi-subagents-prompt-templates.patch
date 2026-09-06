@@ -1,0 +1,12 @@
+diff --git a/src/agent-runner.ts b/src/agent-runner.ts
+--- a/src/agent-runner.ts
++++ b/src/agent-runner.ts
+@@ -751,7 +751,7 @@
+     additionalExtensionPaths,
+     extensionsOverride,
+     noSkills,
+-    noPromptTemplates: true,
++    noPromptTemplates: false,
+     noThemes: true,
+     noContextFiles: true,
+     systemPromptOverride: () => systemPrompt,

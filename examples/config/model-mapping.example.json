@@ -1,0 +1,7 @@
+{
+  "Explore": "openai-codex/gpt-5.6-terra",
+  "general-purpose": "openai-codex/gpt-6-astra",
+  "critic": "openai-codex/gpt-6-astra",
+  "workhorse": "xai/grok-4.6",
+  "visual-expert": "openai-codex/gpt-6-astra"
+}
