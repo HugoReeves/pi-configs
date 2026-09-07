@@ -29,7 +29,7 @@ class ReferenceCheckTests(unittest.TestCase):
     def test_selection_counts(self):
         self.assertEqual(len(check.SKILLS), 15)
         self.assertEqual(len(check.AGENTS), 5)
-        self.assertEqual(len(check.PROMPTS), 3)
+        self.assertEqual(len(check.PROMPTS), 1)
 
 
 if __name__ == "__main__":

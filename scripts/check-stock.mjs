@@ -97,13 +97,13 @@ try {
     cwd: process.cwd(), agentDir: process.env.PI_CODING_AGENT_DIR,
     promptPaths: [path.join(repo, "examples/prompts")], includeDefaults: false,
   });
-  assert.equal(prompts.length, 3);
+  assert.equal(prompts.length, 1);
   const defaultPrompt = expandPromptTemplate("/dev-manager", prompts);
   assert.ok(defaultPrompt.includes("Goal:\n\nthe current task"));
   const explicitPrompt = expandPromptTemplate("/dev-manager implement the demo", prompts);
   assert.ok(explicitPrompt.includes("Goal:\n\nimplement the demo"));
   assert.ok(!explicitPrompt.includes("${@"));
-  check("Three prompt templates load; dev-manager default and multiword arguments expand");
+  check("One prompt template loads; dev-manager default and multiword arguments expand");
 
   const { loadThemeFromPath } = await load(`${piPackage}/dist/modes/interactive/theme/theme.js`);
   const themes = fs.readdirSync(path.join(repo, "examples/themes")).filter((name) => name.endsWith(".json"));

@@ -14,7 +14,7 @@ SKILLS = {
     "repo-init", "directory-discovery", "agent-vault", "diagnose-crash", "omarchy",
 }
 AGENTS = {"Explore", "general-purpose", "critic", "workhorse", "visual-expert"}
-PROMPTS = {"dev-manager", "sparring-partner", "steel-and-stress"}
+PROMPTS = {"dev-manager"}
 
 
 def frontmatter(text):
@@ -62,7 +62,7 @@ def main():
         if "model" in frontmatter(path.read_text()):
             errors.append(f"{path.relative_to(ROOT)}: default agent has a fixed model")
     if {p.stem for p in (ROOT / "examples/prompts").glob("*.md")} != PROMPTS:
-        errors.append("prompt selection differs from the agreed three prompts")
+        errors.append("prompt selection differs from the agreed one prompt")
     for path in ROOT.rglob("*"):
         if ".git" in path.relative_to(ROOT).parts or "__pycache__" in path.parts:
             continue

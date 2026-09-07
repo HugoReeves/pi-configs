@@ -19,7 +19,7 @@ Nix and Home Manager are not required; the optional repo-init skill is deliberat
 | Directory | Contents |
 | --- | --- |
 | [Agents](examples/agents/) | Explore, general-purpose, critic, workhorse, and optional visual-expert. |
-| [Prompts](examples/prompts/) | dev-manager, sparring-partner, and steel-and-stress. |
+| [Prompts](examples/prompts/) | dev-manager. |
 | [Core skills](examples/skills/core/) | grilling, grill-me, the three PRD skills, show-me, skill-author, and a background-tool guide. |
 | [Optional skills](examples/skills/optional/) | Exa search, worktrunks, repo-init, directory-discovery, and agent-vault. |
 | [Platform skills](examples/skills/platform/) | Omarchy and Linux crash diagnosis, with their supporting guides. |
@@ -56,7 +56,7 @@ It is not needed for the parent `/dev-manager` prompt. Without the original disa
 
 ## Checks
 
-Reference baseline: **stock Pi 0.84.4**. Loading checks passed for five agents, 15 skills, three prompts, four themes, and the listed plugins.
+Reference baseline: **stock Pi 0.84.4**. Loading checks passed for five agents, 15 skills, one prompt, four themes, and the listed plugins.
 An external background-source copy also passed command completion and cancellation checks with a mocked message sink.
 These are not full interactive or model-driven tests. No paid API requests were made.
 
